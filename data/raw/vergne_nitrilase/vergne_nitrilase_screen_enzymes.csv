@@ -1,0 +1,164 @@
+Nitrilase ID,UniProt ID,row_y_pdf,line_text,page
+NIT01,Q978Y4,103.6208267211914,Q978Y4 Aliphatic amidase Thermoplasma volcanium -,3
+NIT02,Q0B186,109.53360748291016,Q0B186 Nitrile hydratase Burkholderia ambifaria (strain ATCC BAA-244 / AMMD) -,3
+NIT04,A7CDP5,115.45429229736328,A7CDP5 Nitrilase/cyanide hydratase and apolipoprotein N-acyltransferase Ralstonia pickettii 12D ++,3
+NIT05,Q3A5U0,121.36710357666016,Q3A5U0 Predicted amidohydrolase Pelobacter carbinolicus (strain DSM 2380 / Gra Bd 1) ++,3
+NIT07,Q5WM18,127.29175567626953,Q5WM18 Methylthioribose recycling protein Bacillus clausii (strain KSM-K16) ++,3
+NIT08,A8YU05,133.20455932617188,A8YU05 Putative uncharacterized protein Lactobacillus helveticus (strain DPC 4571) +,3
+NIT09,B1MWQ8,139.12521362304688,B1MWQ8 Predicted amidohydrolase Leuconostoc citreum (strain KM20) -,3
+NIT13,B0V7M6,145.03802490234375,B0V7M6 Putative uncharacterized protein Acinetobacter baumannii (strain AYE) +,3
+NIT14,Q7M8G2,150.96267700195312,Q7M8G2 HYDROLASE-Predicted amidohydrolase Wolinella succinogenes ++,3
+NIT15,A6GDG9,156.87548828125,A6GDG9 Carbon-nitrogen hydrolase family protein Plesiocystis pacifica SIR-1 -,3
+NIT17,Q74ED5,162.79617309570312,"Q74ED5 Glycosyl hydrolase, family 10 Geobacter sulfurreducens +",3
+NIT18,A5VIE2,168.708984375,A5VIE2 Nitrilase/cyanide hydratase and apolipoprotein N-acyltransferase Lactobacillus reuteri (strain DSM 20016) ++,3
+NIT20,A7HTX4,174.63360595703125,A7HTX4 Nitrilase/cyanide hydratase and apolipoprotein N-acyltransferase Parvibaculum lavamentivorans (strain DS-1 / DSM 13023 / NCIMB 13966) ++,3
+NIT22,A8FQL4,180.54641723632812,A8FQL4 Nitrilase Shewanella sediminis (strain HAW-EB3) +,3
+NIT24,Q13FH1,186.46710205078125,Q13FH1 Putative carbon-nitrogen hydrolase Burkholderia xenovorans (strain LB400) -,3
+NIT26,Q7MB65,192.37991333007812,Q7MB65 Similar to nitrilase. Putative secreted protein Photorhabdus luminescens subsp. laumondii +,3
+NIT27,A5G317,198.30453491210938,A5G317 Nitrilase/cyanide hydratase and apolipoprotein N-acyltransferase Acidiphilium cryptum (strain JF-5) -,3
+NIT28,A5V4Y8,204.21734619140625,A5V4Y8 Nitrilase Sphingomonas wittichii (strain RW1 / DSM 6014 / JCM 10273) ++,3
+NIT29,Q9Z5U5,210.13015747070312,Q9Z5U5 Hydrolase Zymomonas mobilis ++,3
+NIT31,Q3IUK0,216.0508575439453,Q3IUK0 Probable amidase (Aliphatic amidase) 2 Natronomonas pharaonis (strain DSM 2160 / ATCC 35678) -,3
+NIT32,Q47S40,221.9636688232422,Q47S40 Putative hydrolase Thermobifida fusca (strain YX) -,3
+NIT33,Q8A9E0,227.8883056640625,Q8A9E0 Beta-ureidopropionase Bacteroides thetaiotaomicron -,3
+NIT35,A6F4Z1,233.80111694335938,A6F4Z1 Predicted amidohydrolase Marinobacter algicola DG893 +,3
+NIT38,A2TUX6,239.72178649902344,"A2TUX6 Hydrolase, carbon-nitrogen family protein Dokdonia donghaensis MED134 ++",3
+NIT39,Q5L1E4,245.6345977783203,Q5L1E4 Hypothetical conserved protein Geobacillus kaustophilus ++,3
+NIT41,Q1GTC5,251.55923461914062,Q1GTC5 Nitrilase/cyanide hydratase and apolipoprotein N-acyltransferase Sphingopyxis alaskensis -,3
+NIT42,A3PNP0,257.4720458984375,A3PNP0 Nitrilase/cyanide hydratase and apolipoprotein N-acyltransferase Rhodobacter sphaeroides (strain ATCC 17029 / ATH 2.4.9) ++,3
+NIT43,Q72KA0,263.3927307128906,Q72KA0 Hypothetical conserved protein Thermus thermophilus (strain HB27 / ATCC BAA-163 / DSM 7039) -,3
+NIT44,B3YVN9,269.3055419921875,"B3YVN9 Hydrolase, carbon-nitrogen family Bacillus cereus W ++",3
+NIT47,Q1H0H4,275.2301940917969,Q1H0H4 Nitrilase/cyanide hydratase and apolipoprotein N-acyltransferase Methylobacillus flagellatus (strain KT / ATCC 51484 / DSM 6875) ++,3
+NIT49,B3PTC8,281.1429748535156,"B3PTC8 Nitrile hydratase protein, beta subunit Rhizobium etli (strain CIAT 652) -",3
+NIT50,Q5LLB2,287.0636901855469,Q5LLB2 Nitrilase family protein Silicibacter pomeroyi -,3
+NIT54,A6LB74,292.9764709472656,"A6LB74 Glycosylhydrolase of carbon-nitrogen family, putative beta-ureidopropParabacteroides distasonis (strain ATCC 8503 / DSM 20701 / NCTC 11152) ++",3
+NIT56,A7HS79,298.9010925292969,A7HS79 Nitrilase/cyanide hydratase and apolipoprotein N-acyltransferase Parvibaculum lavamentivorans (strain DS-1 / DSM 13023 / NCIMB 13966) +,3
+NIT60,A2BKF1,304.8139343261719,A2BKF1 Predicted amidohydrolase Hyperthermus butylicus (strain DSM 5456 / JCM 9403) -,3
+NIT61,Q0AX54,310.734619140625,Q0AX54 N-carbamoyl-D-amino acid amidohydrolase Syntrophomonas wolfei subsp. wolfei (strain Goettingen) -,3
+NIT62,B2GAJ5,316.6474304199219,B2GAJ5 Putative uncharacterized protein Lactobacillus fermentum (strain IFO 3956 / LMG 18251) ++,3
+NIT65,Q92DM8,322.5720520019531,Q92DM8 Lin0785 protein Listeria innocua ++,3
+NIT66,Q5NN79,328.48486328125,Q5NN79 Nitrilase Zymomonas mobilis ++,3
+NIT68,B5QN22,334.4055480957031,B5QN22 Putative uncharacterized protein Lactobacillus rhamnosus HN001 -,3
+NIT69,A1T2T6,340.318359375,A1T2T6 Nitrile hydratase Mycobacterium vanbaalenii (strain DSM 7251 / PYR-1) ++,3
+NIT71,Q2G6S2,346.2311706542969,Q2G6S2 Nitrilase/cyanide hydratase and apolipoprotein N-acyltransferase Novosphingobium aromaticivorans (strain DSM 12444) ++,3
+NIT72,Q8DS86,352.1557922363281,Q8DS86 Putative carbon-nitrogen hydrolase Streptococcus mutans -,3
+NIT75,Q9Y9L1,358.068603515625,Q9Y9L1 Putative hydrolase Aeropyrum pernix -,3
+NIT76,Q0JYD3,363.9892883300781,Q0JYD3 Aliphatic amidase Ralstonia eutropha (strain ATCC 17699 / H16 / DSM 428 / Stanier 337) ++,3
+NIT78,Q6AMZ4,369.902099609375,Q6AMZ4 Putative uncharacterized protein Desulfotalea psychrophila -,3
+NIT79,Q0VQQ4,375.8267517089844,Q0VQQ4 Carbon-nitrogen hydrolase family protein Alcanivorax borkumensis (strain SK2 / ATCC 700651 / DSM 11573) +,3
+NIT82,A3ZI58,381.7395324707031,"A3ZI58 Hydrolase, carbon-nitrogen family Campylobacter jejuni subsp. jejuni 84-25 +",3
+NIT83,A9IQP5,387.6602478027344,A9IQP5 Putative hydrolase Bordetella petrii (strain ATCC BAA-461 / DSM 12804 / CCUG 43448) -,3
+NIT84,Q11S48,393.5730285644531,Q11S48 Carbon-nitrogen hydrolase Cytophaga hutchinsonii (strain ATCC 33406 / NCIMB 9469) ++,3
+NIT85,A2BNC1,399.4976806640625,A2BNC1 Predicted amidohydrolase Hyperthermus butylicus (strain DSM 5456 / JCM 9403) -,3
+NIT86,Q6F7F6,405.4104919433594,Q6F7F6 Putative uncharacterized protein Acinetobacter sp. (strain ADP1) ++,3
+NIT88,Q3A0A3,411.3311767578125,Q3A0A3 Predicted amidohydrolase Pelobacter carbinolicus (strain DSM 2380 / Gra Bd 1) -,3
+NIT89,A4T4A5,417.2439880371094,A4T4A5 Nitrile hydratase Mycobacterium gilvum (strain PYR-GCK) -,3
+NIT90,A1AU99,423.1686096191406,A1AU99 Nitrilase/cyanide hydratase and apolipoprotein N-acyltransferase Pelobacter propionicus (strain DSM 2379) -,3
+NIT92,O30121,429.0814208984375,O30121 Putative uncharacterized protein Archaeoglobus fulgidus -,3
+NIT93,B1HZZ4,435.00408935546875,B1HZZ4 Predicted amidohydrolase Lysinibacillus sphaericus (strain C3-41) ++,3
+NIT94,Q2RWF2,440.9169006347656,Q2RWF2 Nitrilase/cyanide hydratase and apolipoprotein N-acyltransferase Rhodospirillum rubrum (strain ATCC 11170 / NCIB 8255) -,3
+NIT95,Q1QX75,446.83953857421875,Q1QX75 Nitrilase/cyanide hydratase and apolipoprotein N-acyltransferase Chromohalobacter salexigens (strain DSM 3043 / ATCC BAA-138 / NCIMB 13768) ++,3
+NIT98,Q1QTM0,452.7523498535156,Q1QTM0 Nitrilase/cyanide hydratase and apolipoprotein N-acyltransferase Chromohalobacter salexigens (strain DSM 3043 / ATCC BAA-138 / NCIMB 13768) ++,3
+NIT99,Q0C4N0,458.6750183105469,"Q0C4N0 Hydrolase, carbon-nitrogen family Hyphomonas neptunium (strain ATCC 15444) ++",3
+NIT101,Q2FQ96,464.5877990722656,Q2FQ96 Porphyromonas-type peptidyl-arginine deiminase Methanospirillum hungatei (strain JF-1 / DSM 864) -,3
+NIT103,B7J760,72.25117492675781,"B7J760 Hydrolase, carbon-nitrogen family Acidithiobacillus ferrooxidans (strain ATCC 23270 / DSM 14882 / NCIB 8455) +",4
+NIT105,Q6FBU7,78.17442321777344,Q6FBU7 Nitrile hydratase subunit beta (Nitrilase) (NHase) Acinetobacter sp. (strain ADP1) ++,4
+NIT106,Q5FTG7,84.08586120605469,Q5FTG7 Putative hydrolase Gluconobacter oxydans ++,4
+NIT111,Q5X6F4,90.00514221191406,Q5X6F4 Putative uncharacterized protein Legionella pneumophila (strain Paris) -,4
+NIT112,Q0BXW9,95.91658020019531,"Q0BXW9 Hydrolase, carbon-nitrogen family Hyphomonas neptunium (strain ATCC 15444) ++",4
+NIT113,A1WWG8,101.82801818847656,A1WWG8 Nitrilase/cyanide hydratase and apolipoprotein N-acyltransferase Halorhodospira halophila (strain DSM 244 / SL1) -,4
+NIT114,Q7NW93,107.75129699707031,Q7NW93 Probable nitrilase Chromobacterium violaceum ++,4
+NIT117,Q1GRP3,113.66273498535156,Q1GRP3 Nitrilase/cyanide hydratase and apolipoprotein N-acyltransferase Sphingopyxis alaskensis -,4
+NIT118,Q2S2E4,119.58201599121094,"Q2S2E4 Hydrolase, carbon-nitrogen family Salinibacter ruber (strain DSM 13855) ++",4
+NIT119,A0LH50,125.49345397949219,A0LH50 Nitrilase/cyanide hydratase and apolipoprotein N-acyltransferase Syntrophobacter fumaroxidans (strain DSM 10017 / MPOB) -,4
+NIT122,Q5LWM4,131.4167022705078,"Q5LWM4 Hydrolase, carbon-nitrogen family Silicibacter pomeroyi -",4
+NIT123,Q5YY10,137.32814025878906,Q5YY10 Putative carbon-nitrogen hydrolase Nocardia farcinica -,4
+NIT125,Q972X1,143.2395782470703,Q972X1 264aa long hypothetical beta-ureidopropionase Sulfolobus tokodaii -,4
+NIT128,Q88ZB5,149.1588897705078,Q88ZB5 Putative uncharacterized protein lp_0433 Lactobacillus plantarum -,4
+NIT131,A0KFB4,155.07032775878906,"A0KFB4 Hydrolase, carbon-nitrogen family Aeromonas hydrophila subsp. hydrophila (strain ATCC 7966 / NCIB 9240) ++",4
+NIT132,Q6MPB5,160.9935760498047,Q6MPB5 Putative amidohydrolase Bdellovibrio bacteriovorus ++,4
+NIT134,A9B254,166.90501403808594,A9B254 Nitrilase/cyanide hydratase and apolipoprotein N-acyltransferase Herpetosiphon aurantiacus (strain ATCC 23779 / DSM 785) ++,4
+NIT136,Q7N038,172.82432556152344,Q7N038 Similar to carbon-nitrogen hydrolase Photorhabdus luminescens subsp. laumondii +,4
+NIT139,Q2S196,178.7357635498047,"Q2S196 Hydrolase, carbon-nitrogen family Salinibacter ruber (strain DSM 13855)",4
+NIT140,Q82LQ7,184.64720153808594,Q82LQ7 Putative hydrolase Streptomyces avermitilis ++,4
+NIT141,A2STE2,190.57044982910156,A2STE2 Nitrilase/cyanide hydratase and apolipoprotein N-acyltransferase Methanocorpusculum labreanum (strain ATCC 43576 / DSM 4855 / Z) -,4
+NIT142,A4Z3G9,196.4818572998047,A4Z3G9 Formamidase Bradyrhizobium sp. (strain ORS278) ++,4
+NIT144,A1ALZ7,202.4011993408203,A1ALZ7 Nitrilase/cyanide hydratase and apolipoprotein N-acyltransferase Pelobacter propionicus (strain DSM 2379) ++,4
+NIT146,Q8THI9,208.31263732910156,Q8THI9 Carbon-nitrogen hydrolase Methanosarcina acetivorans ++,4
+NIT149,O58376,214.2240447998047,O58376 Putative uncharacterized protein PH0642 Pyrococcus horikoshii ++,4
+NIT151,Q9K0W5,220.14732360839844,Q9K0W5 Nitrilase Neisseria meningitidis serogroup B ++,4
+NIT152,A1RVM3,226.0587615966797,A1RVM3 Nitrilase/cyanide hydratase and apolipoprotein N-acyltransferase Pyrobaculum islandicum (strain DSM 4184 / JCM 9189) -,4
+NIT155,Q0VS65,231.97805786132812,Q0VS65 Carbon-nitrogen hydrolase family protein Alcanivorax borkumensis (strain SK2 / ATCC 700651 / DSM 11573) ++,4
+NIT158,A5VE02,237.8894805908203,A5VE02 Nitrilase Sphingomonas wittichii (strain RW1 / DSM 6014 / JCM 10273) +,4
+NIT160,Q0KCK5,243.81275939941406,Q0KCK5 Nitrilase Ralstonia eutropha (strain ATCC 17699 / H16 / DSM 428 / Stanier 337) ++,4
+NIT161,,249.72418212890625,Hypothetical conserved protein cloaca metagenome +,4
+NIT163,Q827N2,255.63563537597656,Q827N2 Putative hydrolase Streptomyces avermitilis ++,4
+NIT165,Q65KK0,261.5549011230469,Q65KK0 Methylthioribose recycling protein Bacillus licheniformis (strain DSM 13 / ATCC 14580) ++,4
+NIT166,Q16D30,267.4663391113281,"Q16D30 Hydrolase, carbon-nitrogen family, putative Roseobacter denitrificans (strain ATCC 33942 / OCh 114) ++",4
+NIT167,Q16A64,273.38958740234375,"Q16A64 Hydrolase, putative Roseobacter denitrificans (strain ATCC 33942 / OCh 114) -",4
+NIT170,Q3A8B7,279.301025390625,Q3A8B7 Putative amidase Pelobacter carbinolicus (strain DSM 2380 / Gra Bd 1) -,4
+NIT177,Q21FT6,285.2203369140625,Q21FT6 Nitrilase/cyanide hydratase and apolipoprotein N-acyltransferase Saccharophagus degradans (strain 2-40 / ATCC 43961 / DSM 17024) ++,4
+NIT180,A8F9S6,291.13177490234375,A8F9S6 Cyanide hydratase Bacillus pumilus (strain SAFR-032) ++,4
+NIT181,Q8KFP8,297.043212890625,Q8KFP8 Carbon-nitrogen hydrolase family protein Chlorobium tepidum ++,4
+NIT182,A6WIN2,302.9664611816406,A6WIN2 Nitrilase/cyanide hydratase and apolipoprotein N-acyltransferase Shewanella baltica (strain OS185) ++,4
+NIT185,Q82NE8,308.87786865234375,Q82NE8 Putative hydrolase Streptomyces avermitilis -,4
+NIT188,B2JQY2,314.7972106933594,B2JQY2 Nitrilase/cyanide hydratase and apolipoprotein N-acyltransferase Burkholderia phymatum (strain DSM 17167 / STM815) +,4
+NIT191,Q13VV3,320.7086486816406,Q13VV3 Nitrilase (NitA) Burkholderia xenovorans (strain LB400) ++,4
+NIT192,A3CTE8,326.63189697265625,A3CTE8 Nitrilase/cyanide hydratase and apolipoprotein N-acyltransferase Methanoculleus marisnigri (strain ATCC 35101 / DSM 1498 / JR1) -,4
+NIT197,Q168S4,332.5433349609375,"Q168S4 Nitrile hydratase, beta subunit Roseobacter denitrificans (strain ATCC 33942 / OCh 114) -",4
+NIT200,Q3B2R0,338.45477294921875,Q3B2R0 Carbon-nitrogen hydrolase family protein Pelodictyon luteolum (strain DSM 273) +,4
+NIT201,Q21JJ5,344.37408447265625,Q21JJ5 Nitrilase/cyanide hydratase and apolipoprotein N-acyltransferase Saccharophagus degradans (strain 2-40 / ATCC 43961 / DSM 17024) ++,4
+NIT202,A8FQQ3,350.2855224609375,A8FQQ3 Nitrilase/cyanide hydratase and apolipoprotein N-acyltransferase Shewanella sediminis (strain HAW-EB3) ++,4
+NIT205,B1MI91,356.208740234375,B1MI91 Hypothetical carbon-nitrogen hydrolase family protein Mycobacterium abscessus (strain ATCC 19977 / DSM 44196) ++,4
+NIT206,B2JMC7,362.12017822265625,B2JMC7 Nitrilase Burkholderia phymatum (strain DSM 17167 / STM815) ++,4
+NIT208,Q5M125,368.0316162109375,Q5M125 Putative uncharacterized protein Streptococcus thermophilus (strain CNRZ 1066) ++,4
+NIT209,B0VHM6,373.950927734375,B0VHM6 Putative uncharacterized protein cloaca metagenome -,4
+NIT211,A6LUR1,379.86236572265625,A6LUR1 Nitrilase/cyanide hydratase and apolipoprotein N-acyltransferase Clostridium beijerinckii (strain ATCC 51743 / NCIMB 8052) ++,4
+NIT213,B2JJS4,385.7856140136719,B2JJS4 Nitrilase/cyanide hydratase and apolipoprotein N-acyltransferase Burkholderia phymatum (strain DSM 17167 / STM815) ++,4
+NIT215,Q8ZVX6,391.6970520019531,"Q8ZVX6 Nitrilase, conjectural Pyrobaculum aerophilum +",4
+NIT217,A4SFT7,397.61639404296875,A4SFT7 Nitrilase/cyanide hydratase and apolipoprotein N-acyltransferase Prosthecochloris vibrioformis (strain DSM 265) -,4
+NIT218,Q7URF9,403.5278015136719,Q7URF9 Beta-alanine synthetase Rhodopirellula baltica ++,4
+NIT219,Q12ZA5,409.4392395019531,Q12ZA5 Nitrilase/cyanide hydratase and apolipoprotein N-acyltransferase Methanococcoides burtonii (strain DSM 6242) -,4
+NIT221,A5V4I3,415.36248779296875,A5V4I3 Nitrilase/cyanide hydratase and apolipoprotein N-acyltransferase Sphingomonas wittichii (strain RW1 / DSM 6014 / JCM 10273) -,4
+NIT223,Q88EJ9,421.27392578125,Q88EJ9 Carbon-nitrogen hydrolase family protein Pseudomonas putida (strain KT2440) -,4
+NIT224,Q9KE11,427.1932373046875,Q9KE11 BH1047 protein Bacillus halodurans ++,4
+NIT225,Q2K3S6,433.10467529296875,Q2K3S6 Putative amidohydrolase protein Rhizobium etli (strain CFN 42 / ATCC 51251) ++,4
+NIT227,A5ETE9,439.0279235839844,A5ETE9 Putative nitrilase Bradyrhizobium sp. (strain BTAi1 / ATCC BAA-1182) ++,4
+NIT228,Q972L1,444.9393615722656,Q972L1 281aa long hypothetical beta-ureidopropionase Sulfolobus tokodaii -,4
+NIT229,Q8ELV4,450.8492126464844,Q8ELV4 Hypothetical conserved protein Oceanobacillus iheyensis ++,4
+NIT231,A5FEE2,456.7705078125,A5FEE2 Nitrilase/cyanide hydratase and apolipoprotein N-acyltransferase Flavobacterium johnsoniae (strain ATCC 17061 / DSM 2064 / UW101) ++,4
+NIT232,Q2NTW0,462.68194580078125,Q2NTW0 Putative uncharacterized protein Sodalis glossinidius (strain morsitans) -,4
+NIT233,Q3IHG2,468.60321044921875,Q3IHG2 Beta-ureidopropionase Pseudoalteromonas haloplanktis (strain TAC 125) ++,4
+NIT235,Q220F6,474.5146484375,Q220F6 Nitrilase/cyanide hydratase and apolipoprotein N-acyltransferase Rhodoferax ferrireducens (strain DSM 15236 / ATCC BAA-621 / T118) -,4
+NIT236,Q8FM85,480.4359436035156,Q8FM85 Putative uncharacterized protein Corynebacterium efficiens +,4
+NIT237,Q6FBU6,486.3475646972656,Q6FBU6 Nitrile hydratase subunit alpha (Nitrilase) (NHase) Acinetobacter sp. (strain ADP1) +,4
+NIT238,Q3IUA3,72.25879669189453,Q3IUA3 Probable amidase (Aliphatic amidase) 3 Natronomonas pharaonis (strain DSM 2160 / ATCC 35678) -,5
+NIT242,Q0RQV0,78.17862701416016,Q0RQV0 Putative nitrilase Frankia alni (strain ACN14a) -,5
+NIT245,Q3INV5,84.1023941040039,Q3INV5 Amidase (Aliphatic amidase) 1 Natronomonas pharaonis (strain DSM 2160 / ATCC 35678) ++,5
+NIT246,Q8KCB4,90.0222396850586,Q8KCB4 Carbon-nitrogen hydrolase family protein Chlorobium tepidum ++,5
+NIT247,Q74H63,95.9460220336914,"Q74H63 Hydrolase, carbon-nitrogen family Geobacter sulfurreducens -",5
+NIT248,A3Q9Y3,101.86585235595703,A3Q9Y3 Nitrilase/cyanide hydratase and apolipoprotein N-acyltransferase Shewanella loihica (strain ATCC BAA-1088 / PV-4) ++,5
+NIT249,A6F516,107.78961944580078,A6F516 Carbon-nitrogen hydrolase family protein Marinobacter algicola DG893 ++,5
+NIT250,Q724C2,113.70946502685547,"Q724C2 Hydrolase, carbon-nitrogen family Listeria monocytogenes serotype 4b (strain F2365) ++",5
+NIT251,A7NK93,119.63323974609375,A7NK93 Nitrilase/cyanide hydratase and apolipoprotein N-acyltransferase Roseiflexus castenholzii (strain DSM 13941 / HLO8) -,5
+NIT253,Q040D3,125.55306243896484,Q040D3 Predicted amidohydrolase Leuconostoc mesenteroides subsp. mesenteroides (strain ATCC 8293 / NCDO 523) ++,5
+NIT254,A9IEH0,131.4768524169922,A9IEH0 Nitrile hydratase subunit beta (Nitrilase) (NHase) Bordetella petrii (strain ATCC BAA-461 / DSM 12804 / CCUG 43448) ++,5
+NIT258,Q2G3P5,137.3966827392578,Q2G3P5 Nitrilase/cyanide hydratase and apolipoprotein N-acyltransferase Novosphingobium aromaticivorans (strain DSM 12444) ++,5
+NIT260,B1MJR3,143.32046508789062,B1MJR3 Putative hydrolase Mycobacterium abscessus (strain ATCC 19977 / DSM 44196) ++,5
+NIT261,Q12IX2,149.24029541015625,Q12IX2 Nitrilase/cyanide hydratase and apolipoprotein N-acyltransferase Shewanella denitrificans (strain OS217 / ATCC BAA-1090 / DSM 15013) ++,5
+NIT262,A4WME9,155.16407775878906,A4WME9 Nitrilase/cyanide hydratase and apolipoprotein N-acyltransferase Pyrobaculum arsenaticum (strain DSM 13514 / JCM 11321) -,5
+NIT264,Q5X5V1,161.08389282226562,Q5X5V1 Putative uncharacterized protein Legionella pneumophila (strain Paris) -,5
+NIT265,Q9HIW8,167.0076904296875,Q9HIW8 Nitrilase related protein Thermoplasma acidophilum -,5
+NIT268,A4XAH8,172.92752075195312,A4XAH8 Nitrilase/cyanide hydratase and apolipoprotein N-acyltransferase Salinispora tropica (strain ATCC BAA-916 / DSM 44818 / CNB-440) -,5
+NIT269,Q3IFH8,178.85128784179688,"Q3IFH8 Putative hydrolase, carbon-nitrogen family Pseudoalteromonas haloplanktis (strain TAC 125) ++",5
+NIT270,A5VXG9,184.7711181640625,A5VXG9 Nitrilase/cyanide hydratase and apolipoprotein N-acyltransferase Pseudomonas putida (strain F1 / ATCC 700007) ++,5
+NIT274,A5MYU1,190.6949005126953,A5MYU1 Predicted nitrilase Clostridium kluyveri (strain ATCC 8527 / DSM 555 / NCIMB 10680) -,5
+NIT275,A7Z3X2,196.61474609375,A7Z3X2 YkrU Bacillus amyloliquefaciens (strain FZB42) ++,5
+NIT277,Q7CSN1,202.53851318359375,Q7CSN1 Amidohydrolase Agrobacterium tumefaciens (strain C58 / ATCC 33970) ++,5
+NIT278,A0LKP2,208.4599151611328,A0LKP2 Nitrilase/cyanide hydratase and apolipoprotein N-acyltransferase Syntrophobacter fumaroxidans (strain DSM 10017 / MPOB) -,5
+NIT279,Q3SVP0,214.38172912597656,Q3SVP0 Nitrilase/cyanide hydratase and apolipoprotein N-acyltransferase Nitrobacter winogradskyi (strain Nb-255 / ATCC 25391) -,5
+NIT280,A8IGC7,220.30352783203125,A8IGC7 Putative amidohydrolase Azorhizobium caulinodans (strain ATCC 43989 / DSM 5975 / ORS 571) -,5
+NIT282,B5YA14,226.225341796875,B5YA14 Beta ureidopropionase Coprothermobacter proteolyticus (strain ATCC 35245 / DSM 5265 / BT) -,5
+NIT283,B1MBK5,232.1471405029297,B1MBK5 Hypothetical nitrilase/cyanide hydratase and apolipoprotein N-acyltranMycobacterium abscessus (strain ATCC 19977 / DSM 44196) -,5
+NIT284,A8INW5,238.06893920898438,A8INW5 Putative nitrile hydratase beta subunit Azorhizobium caulinodans (strain ATCC 43989 / DSM 5975 / ORS 571) -,5
+NIT285,A8FVZ3,243.9905548095703,A8FVZ3 Putative carbon-nitrogen hydrolase Shewanella sediminis (strain HAW-EB3) -,5

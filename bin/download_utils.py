@@ -6,7 +6,7 @@ Helper utils to pull down biology data
 import os
 import numpy as np
 import logging
-from typing import Tuple, Optional, List
+from typing import Tuple, Optional, List, Dict
 import tempfile
 import copy
 
@@ -694,6 +694,181 @@ def debug_pubchem():
         query_syns, query_type="synonym", save_file="pubchem_syns.txt"
     )
 
+def uniparc_translate(accession: str):
+    """
+    When querying UniParc with a UniProt accession fails, we turn to this
+    endpoint to save our sequences
+    Args:
+        accession (str): The UniProt accession ID
+    Returns:
+        List[Dict[str, str]]: A list of dictionaries with the UniParc ID, sequence, and length
+    """
+    url = "https://rest.uniprot.org/uniparc/search"
+    params = {
+        "query": accession,
+        "format": "json",
+        "size": 25,
+    }
+    r = requests.get(url, params=params)
+    r.raise_for_status()
+    hits = r.json().get("results", [])
+    return [
+        {
+            "upi": hit["uniParcId"],
+            "sequence": hit["sequence"]["value"],
+            "length": hit["sequence"]["length"],
+        }
+        for hit in hits
+    ]
+
+
+def _uniparc_entry_to_record(entry: dict) -> Optional[Dict[str, str]]:
+    """
+    Normalize one UniParc JSON object to upi / sequence / length.
+
+    Args:
+        entry: UniParc entry dict from REST JSON.
+
+    Returns:
+        Optional[Dict[str, str]]: Parsed record, or None if required fields are missing.
+    """
+
+    if not entry:
+        return None
+    upi = entry.get("uniParcId")
+    seq_block = entry.get("sequence") or {}
+    if not upi or not isinstance(seq_block, dict):
+        return None
+    sequence = seq_block.get("value")
+    if not sequence:
+        return None
+    length = seq_block.get("length", len(sequence))
+    return {"upi": upi, "sequence": sequence, "length": length}
+
+
+def uniparc_resolve_by_accession(
+    accession: str,
+    timeout: int = 60,
+) -> List[Dict[str, str]]:
+    """
+    Resolve a UniProtKB accession to UniParc record(s) via the accession endpoint.
+
+    Unlike uniparc_translate (free-text search on the accession string), this
+    function first calls GET /uniparc/accession/{accession}, then falls back to
+    GET /uniparc/search?query=uniprotkb:{accession}.
+
+    Args:
+        accession (str): UniProtKB accession (e.g. Q0B186 or P04637.2).
+        timeout (int): Request timeout in seconds.
+
+    Returns:
+        List[Dict[str, str]]: Zero or more dicts with keys upi, sequence, length.
+    """
+
+    acc = accession.strip()
+    if not acc:
+        return []
+
+    candidates = [acc]
+    base_acc = acc.split(".", 1)[0]
+    if base_acc != acc:
+        candidates.append(base_acc)
+
+    headers = {"Accept": "application/json"}
+    seen_upi: set[str] = set()
+    records: List[Dict[str, str]] = []
+
+    for candidate in candidates:
+        url = f"https://rest.uniprot.org/uniparc/accession/{candidate}"
+        r = requests.get(url, headers=headers, timeout=timeout)
+        if r.status_code == 200:
+            rec = _uniparc_entry_to_record(r.json())
+            if rec and rec["upi"] not in seen_upi:
+                seen_upi.add(rec["upi"])
+                records.append(rec)
+            return records
+        if r.status_code not in (400, 404):
+            r.raise_for_status()
+
+    search_url = "https://rest.uniprot.org/uniparc/search"
+    for candidate in candidates:
+        params = {
+            "query": f"uniprotkb:{candidate}",
+            "format": "json",
+            "size": 25,
+        }
+        r = requests.get(search_url, params=params, headers=headers, timeout=timeout)
+        r.raise_for_status()
+        for hit in r.json().get("results", []):
+            rec = _uniparc_entry_to_record(hit)
+            if rec and rec["upi"] not in seen_upi:
+                seen_upi.add(rec["upi"])
+                records.append(rec)
+        if records:
+            break
+
+    return records
+
+
+def download_seqs(accessions: List[str]) -> Dict[str, str]:
+    """
+    Download protein sequences for UniProt accessions.
+    Tries UniProtKB FASTA, then UniParc FASTA by accession. If response is
+    still None, uses uniparc_translate to resolve a UPI and fetches FASTA
+    (or uses the sequence returned by the search).
+    Args:
+        accessions (List[str]): The UniProtKB accession IDs.
+    Returns:
+        Dict[str, str]: Accession to sequence mapping for successful lookups.
+    """
+    outdict: Dict[str, str] = {}
+
+    for accession in accessions:
+        acc = str(accession).strip()
+        if not acc:
+            continue
+
+        response = None
+        try:
+            response = requests.get(f"https://rest.uniprot.org/uniprotkb/{acc}.fasta")
+            response.raise_for_status()
+        except requests.exceptions.HTTPError:
+            try:
+                response = requests.get(f"https://rest.uniprot.org/uniparc/{acc}.fasta")
+                response.raise_for_status()
+            except requests.exceptions.RequestException:
+                pass
+
+        if response is None or response.text == "":
+
+            print(f"no response for {acc}, running uniparc translate")
+            uniparc_translations = uniparc_translate(acc)
+
+            if not uniparc_translations:
+                logging.warning(f"No UniParc translations found for {acc}")
+                continue
+
+            if len(uniparc_translations) > 1:
+                logging.warning(
+                    f"Multiple UniParc translations for {acc}; using first hit "
+                    f"({uniparc_translations[0]['upi']})"
+                )
+
+            hit = uniparc_translations[0]
+            try:
+                response = requests.get(f"https://rest.uniprot.org/uniparc/{hit['upi']}.fasta")
+                response.raise_for_status()
+
+            except requests.exceptions.RequestException:
+                if hit.get("sequence"):
+                    outdict[acc] = hit["sequence"]
+                else:
+                    logging.warning(f"Failed to download sequence for {acc} (UPI {hit['upi']})")
+                continue
+            
+        lines = [ln for ln in response.text.splitlines() if not ln.startswith(">")]
+        outdict[acc] = "".join(lines).strip()
+    return outdict
 
 if __name__ == "__main__":
     debug_pubchem()
