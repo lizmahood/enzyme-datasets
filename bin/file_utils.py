@@ -3,6 +3,8 @@ import pickle
 from typing import Any
 import os
 
+import pandas as pd
+
 
 def pickle_obj(obj: Any, outfile: str = "temp_dir/temp.p") -> None:
     """pickle_obj.
@@ -32,6 +34,25 @@ def pickle_load(infile: str = "temp_dir/temp.p") -> Any:
     """
     with open(infile, "rb") as fp:
         return pickle.load(fp)
+
+
+def drop_rows_without_seq(df: pd.DataFrame, seq_col: str = "SEQ") -> pd.DataFrame:
+    """
+    Remove rows where protein sequence is missing or blank
+
+    Args:
+        df (pd.DataFrame): Table containing a sequence column
+        seq_col (str): Name of the sequence column
+
+    Returns:
+        pd.DataFrame: all rows with non-empty sequence string
+    """
+
+    if seq_col not in df.columns:
+        return df.copy()
+    seq = df[seq_col]
+    keep = seq.notna() & seq.astype(str).str.strip().ne("")
+    return df.loc[keep].copy()
 
 
 def make_dir(filename: str) -> None:
