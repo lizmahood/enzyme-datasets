@@ -19,10 +19,13 @@ Enzyme datasets used to benchmark enzyme-substrate promiscuity models
 | halogenase       | halogenase_NaCl.csv                  | Regression     |       42 |       62 |      2604 |
 | halogenase       | halogenase_NaCl_binary.csv           | Binary         |       42 |       62 |      2604 |
 | duf              | duf_binary.csv                       | Binary         |      161 |       17 |      2737 |
+| Koper aminotrans.| koper_at_all_binary.csv              | Binary         |       32 |      109*|      3658 |
+| Vergne nitrilase | vergne_nitrilase_screen_binary.csv   | Binary         |      163 |       26 |      4050 |
 | gt               | gt_acceptors_achiral_categorical.csv | Categorical    |       54 |       90 |      4298 |
 | gt               | gt_acceptors_achiral_binary.csv      | Binary         |       54 |       90 |      4298 |
 | gt               | gt_acceptors_chiral_binary.csv       | Binary         |       54 |       91 |      4347 |
 | gt               | gt_acceptors_chiral_categorical.csv  | Categorical    |       54 |       91 |      4347 |
+| α-KG/Fe(II) dep. | catnip_screen_binary.csv             | Binary         |       95 |       75 |      5880 |
 | esterase         | esterase_binary.csv                  | Binary         |      146 |       96 |     14016 |
 | davis            | davis_filtered.csv                   | Regression     |      318 |       72 |     22896 |
 | davis            | davis.csv                            | Regression     |      405 |       72 |     29160 |
@@ -30,6 +33,7 @@ Enzyme datasets used to benchmark enzyme-substrate promiscuity models
 | phosphatase      | phosphatase_achiral_binary.csv       | Binary         |      218 |      108 |     23544 |
 | phosphatase      | phosphatase_chiral.csv               | Regression     |      218 |      165 |     35970 |
 | phosphatase      | phosphatase_chiral_binary.csv        | Binary         |      218 |      165 |     35970 |
+* These substrates are inclusive of donors and acceptors. Other transferase screens fix one and vary the other.
 
 ### Citations
 
@@ -39,20 +43,25 @@ If you use any of these datasets, please cite the following, respective datasets
 
 2.  Black, G. W. et al. A high-throughput screening method for determining the substrate scope of nitrilases. Chemical Communications 51, 2660–2662 (2015).   
 
-3.  Davis, M. I. et al. Comprehensive analysis of kinase inhibitor selectivity. Nature biotechnology 29, 1046–1051 (2011).    
+3.  Davis, M. I. et al. Comprehensive analysis of kinase inhibitor selectivity. Nature biotechnology 29, 1046–1051 (2011).  
 
 4.  Hie, B., Bryson, B. D. & Berger, B. Leveraging uncertainty in machine learning accelerates biological discovery and design. Cell Systems 11, 461-477. e9 (2020).    
 
-5.  Huang, H. et al. Panoramic view of a superfamily of phosphatases through substrate profiling. PNAS 112, E1974–E1983 (2015).    
+5.  Huang, H. et al. Panoramic view of a superfamily of phosphatases through substrate profiling. PNAS 112, E1974–E1983 (2015).  
 
-6.  Li, T. et al. Exploration of transaminase diversity for the oxidative conversion of natural amino acids into 2-ketoacids and high-value chemicals. ACS Catalysis 10, 7950–7957 (2020).    
+6.  Koper, K. et al. Mapping multi-substrate specificity of Arabidopsis aminotransferases. Nature Plants 11, 1863–1876 (2025). 
 
-7.  Martínez-Martínez, M. et al. Determinants and Prediction of Esterase Substrate Promiscuity Patterns. ACS Chem. Biol. 13, 225–234 (2018).    
+7.  Li, T. et al. Exploration of transaminase diversity for the oxidative conversion of natural amino acids into 2-ketoacids and high-value chemicals. ACS Catalysis 10, 7950–7957 (2020).    
 
-8.  Robinson, S. L., Smith, M. D., Richman, J. E., Aukema, K. G. & Wackett, L. P. Machine learning-based prediction of activity and substrate specificity for OleA enzymes in the thiolase superfamily. Synth Biol 5, (2020).    
+8.  Martínez-Martínez, M. et al. Determinants and Prediction of Esterase Substrate Promiscuity Patterns. ACS Chem. Biol. 13, 225–234 (2018).    
+
+9.  Paton, A.E. et al. Connecting chemical and protein sequence space to predict biocatalytic reactions. Nature 646, 108–116 (2025).
+
+10.  Robinson, S. L., Smith, M. D., Richman, J. E., Aukema, K. G. & Wackett, L. P. Machine learning-based prediction of activity and substrate specificity for OleA enzymes in the thiolase superfamily. Synth Biol 5, (2020).   
+
+11.  Vergne-Vaxelaire, C. et al. Nitrilase Activity Screening on Structurally Diverse Substrates: Providing Biocatalytic Tools for Organic Synthesis. Adv. Synth. Catal., 355: 1763-1779 (2013).
 
 9.  Yang, M. et al. Functional and informatics analysis enables glycosyltransferase activity prediction. Nature Chemical Biology 14, 1109–1117 (2018).    
-
 
 
 ## Install
@@ -61,8 +70,7 @@ Creating an env:
 
 `conda create -c conda-forge -n enz-datasets rdkit python=3.6`
 
-other packages: xlrd, scipy, tqdm, openpyxl, cirpy, Biopython, requests, tabulate
-
+other packages: xlrd, scipy, tqdm, openpyxl, cirpy, Biopython, requests, tabulate, pymupdf, opencv-python, pillow
 
 ## Dataset descriptions
 
@@ -150,6 +158,27 @@ Nitrilase data is extracted directly from Black et al. and uniprot ids are conve
 
 Aminotransferase data is extracted directly from Li et al. and uniprot ids are converted to corresponding sequences.
 
+### NEW! Koper Aminotransferase
+
+**Source:** Koper et al. *Nat. Plants* 2025.
+**Parser file:** `bin/reformat_koper_aminotransferases.py`
+
+In this study, each enzyme is screened for activity against donor and accpetor *pairs*. This effectively means that each enzyme has *two* substrates simultaneously, though the `koper_at_all_binary.csv` only lists one per row, to keep with the repo's convention. The Parser file also outputs a folder of `koper_at_donor_specific` enzyme screens, one for each of the seven donor substrates. This is more akin to the other transferase screens in this repo, in which either the donor or acceptor substrate was fixed.
+
+### NEW! Vergne Nitrilases
+
+**Source:** Vergne-Vaxelaire et al. *Adv. Synth. Catal.* 2013.
+**Parser file:** `bin/reformat_vergne_nitrilase.py`
+
+The raw data (`data/raw/vergne_nitrilase/adsc_201201098_sm_miscellaneous_information.pdf`) is an activity table in pdf format. The extraction code captures the activity value per enzyme-substrate pair, and downloads the enzyme sequence from UniProt. Intermediate files are output in `data/raw/vergne_nitrilases`.
+
+### NEW! α-ketoglutarate/Fe(II) dependent enzymes (CATNIP)
+
+**Source:** Paton et al. *Nature* 2025.
+**Parser file:** `bin/reformat_catnip.py`
+
+Raw data is spread across three files. Enzyme-substrate pairs were labeled as active if they were observed as active in the screen (and not from a literature search). Pairs were labled as inactive if the enzyme was screened and could express, the substrate was visible by Mass Spectrometry, and no activity was observed. See `bin/reformat_catnip.py` for more details.
+
 
 ## Structure and MSA Extraction
 
@@ -166,6 +195,6 @@ Aminotransferase data is extracted directly from Li et al. and uniprot ids are c
 |  7 | duf              | 2Y7F     |
 |  8 | gt               | 3HBF     |
 
-For certain pipelines, we may be interested in having access to one protein crystal structure representative of the dataset tested or an alignment of allt he proteins in the dataset. We extract these crystal structure references as well as alignments using the file: `create_ref_and_aligns.sh.`  The table above includes all the PDB ID's used as reference structures.  
+For certain pipelines, we may be interested in having access to one protein crystal structure representative of the dataset tested or an alignment of all the proteins in the dataset. We extract these crystal structure references as well as alignments using the file: `create_ref_and_aligns.sh.`  The table above includes all the PDB ID's used as reference structures.  
 
 Note that MuscleCommandline must be installed to do this. 
